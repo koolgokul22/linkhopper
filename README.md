@@ -10,6 +10,8 @@ A lightweight Chrome extension that turns any tab's URL into a scannable QR code
 [![CI](https://github.com/koolgokul22/linkhopper/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/koolgokul22/linkhopper/actions/workflows/ci.yml)
 [![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](LICENSE)
 
+Built with plain JavaScript (Manifest V3), [qr-code-styling](https://github.com/kozakdenys/qr-code-styling), Node's built-in test runner with jsdom, and GitHub Actions for CI and release packaging.
+
 ---
 
 ## ✨ Features
